@@ -1710,6 +1710,14 @@ Që të ftoni një shok për një lojë, mund të përdorni zërin e menusë së
         <source>Name:</source>
         <translation>Emër:</translation>
     </message>
+    <message>
+        <source>Keep local message history</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Store this room\&apos;s messages on this device when account history logging is enabled.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BookmarkManageDlg</name>
@@ -2017,6 +2025,147 @@ Aktivizoni kamerën ose ndani ekranin tuaj</translation>
     </message>
 </context>
 <context>
+    <name>CertItemPrivateLoaderPrivate</name>
+    <message>
+        <source>Error</source>
+        <translation>Gabim</translation>
+    </message>
+    <message>
+        <source>Error accessing private key.
+Reason: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>CertItemStore</name>
+    <message>
+        <source>(not usable)</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>CertItemStorePrivate</name>
+    <message>
+        <source>Incorrect passphrase.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unable to open or read file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unable to decode format.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Gabim</translation>
+    </message>
+    <message>
+        <source>Error importing certificate and private key.
+Reason: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>CertView</name>
+    <message>
+        <source>View Certificate</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>CertViewDlg</name>
+    <message>
+        <source>Common Name (CN)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Email Address</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PKCS#9 Email Address</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Organization (O)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Organizational Unit (OU)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Locality (L)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>State (ST)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Country Code (C)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Incorporation Locality</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Incorporation State</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Incorporation Country</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>URI</source>
+        <translation>URI</translation>
+    </message>
+    <message>
+        <source>Domain Name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>IP Adddress</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>XMPP Address (JID)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Serial Number: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Subject</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Issuer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Validity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Not before: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Not after:  %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>CertificateDisplay</name>
     <message>
         <source>Certificate Information</source>
@@ -2236,6 +2385,10 @@ Doni ende të mbyllet dritarja?</translation>
         <source>%1 encryption is enabled</source>
         <translation>Fshehtëzimi %1 është i aktivizuar</translation>
     </message>
+    <message>
+        <source>Message NOT sent: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>ChatEdit</name>
@@ -2269,6 +2422,37 @@ Doni ende të mbyllet dritarja?</translation>
     <message>
         <source>Reply to %1</source>
         <translation>Përgjigju %1</translation>
+    </message>
+</context>
+<context>
+    <name>ChatMediaViewerSource</name>
+    <message>
+        <source>Account closed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Chat media history unavailable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot read chat media</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This media is not in locally indexed chat history</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This file is no longer in the loaded chat messages</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Media source unavailable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Image exceeds the requested size limit</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -3521,6 +3705,10 @@ Të vazhdohet?</translation>
         <source>Unable to decrypt archived message</source>
         <translation>S’arrihet të deshifrohet mesazh i arkivuar</translation>
     </message>
+    <message>
+        <source>This message was not encrypted for your device</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>EditItemDlg</name>
@@ -4604,6 +4792,18 @@ që lejohen lidhje dalëse TCP.</translation>
         <source>requires compliant client</source>
         <translation>lyp klient të përputhshëm</translation>
     </message>
+    <message>
+        <source>Require encrypted file transfer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Require an encrypted file source. In an encrypted chat, HTTP uploads remain encrypted even when this option is unchecked.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The file is unavailable for sharing</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>FileShareDownloader</name>
@@ -4611,12 +4811,50 @@ që lejohen lidhje dalëse TCP.</translation>
         <source>The file is larger than the automatic download limit</source>
         <translation>Kartela është më e madhe se kufiri i shkarkimit automatik</translation>
     </message>
+    <message>
+        <source>Media exceeds the requested size limit</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>FileShareDownloader::Private</name>
     <message>
         <source>Download sources are not given</source>
         <translation>S’janë dhënë burime shkarkimi</translation>
+    </message>
+</context>
+<context>
+    <name>FileSharingDeviceOpener</name>
+    <message>
+        <source>Copy link</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Copy video link</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Download the complete file before playing it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>FileSharingItem</name>
+    <message>
+        <source>The file is unavailable for sharing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The file is already being published</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The file has no usable content metadata</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No usable file source</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4649,6 +4887,10 @@ që lejohen lidhje dalëse TCP.</translation>
         <source>Incomplete media download</source>
         <translation>Shkarkim medie i paplotë</translation>
     </message>
+    <message>
+        <source>Cannot start file download</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>FileSharingPublication</name>
@@ -4673,8 +4915,40 @@ që lejohen lidhje dalëse TCP.</translation>
         <translation>U botua te shërbimi HttpUpload</translation>
     </message>
     <message>
-        <source>Failed to publish on HttpUpload service: %1</source>
-        <translation>Dështoi botimi te shërbimi HttpUpload: %1</translation>
+        <source>The account is unavailable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>HTTP upload service is unavailable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypted file publication is unavailable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The file is too large for encrypted HTTP upload</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot read the file for encrypted upload</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>HTTP upload did not finish</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>HTTP upload failed: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypted file sharing requires an HTTPS download URL</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The encrypted HTTP URL is invalid</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5325,6 +5599,90 @@ Arsye: %1</translation>
         <source>Archive response omitted the requested index</source>
         <translation>Përgjigja e arkivit nuk përfshinte indeksin e kërkuar</translation>
     </message>
+    <message>
+        <source>Could not retract a message as moderator: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not decrypt %1 message from %2: %3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encryption</source>
+        <translation>Fshehtëzim</translation>
+    </message>
+    <message>
+        <source>The room topic was not sent: no active XMPP stream.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Keep local message history</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Store this room&apos;s messages on this device when account history logging is enabled.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot share files: the selected room encryption method is unavailable.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encryption changed while uploading the file. Its key was not sent.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select encryption method</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypted file was uploaded, but the room is not ready for secure delivery. Its key was not sent.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Room membership or encryption policy changed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The room is not connected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encryption: %1</source>
+        <translation>Fshehtëzim: %1</translation>
+    </message>
+    <message>
+        <source>Encryption: %1 (%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The room encryption selection changed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The room has no known member JIDs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: the room encryption policy changed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: no active XMPP stream</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: the room encryption session is unavailable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypted messages cannot be read by the following absent members because they have no published encryption devices: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>GCMainDlg::Private</name>
@@ -5339,6 +5697,14 @@ Arsye: %1</translation>
     <message>
         <source>Room membership lost; attempting to rejoin.</source>
         <translation>Anëtarësia në dhomë u humb; po provohet rihyrja.</translation>
+    </message>
+    <message>
+        <source>Room Topic</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The room topic is not end-to-end encrypted. Send it anyway?</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5910,6 +6276,10 @@ Që të ftoni një shok për një lojë, mund të përdorni zërin e menusë së
         <source>Any Script</source>
         <translation>Çfarëdo Shkrimi</translation>
     </message>
+    <message>
+        <source>The room topic is not end-to-end encrypted.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>HTMLTextMenu</name>
@@ -5989,19 +6359,19 @@ Që të ftoni një shok për një lojë, mund të përdorni zërin e menusë së
     </message>
     <message>
         <source>&amp;First</source>
-        <translation>E &amp;parë</translation>
+        <translation type="vanished">E &amp;parë</translation>
     </message>
     <message>
         <source>&amp;Previous</source>
-        <translation>E &amp;mëparshmja</translation>
+        <translation type="vanished">E &amp;mëparshmja</translation>
     </message>
     <message>
         <source>&amp;Next</source>
-        <translation>Pas&amp;uesja</translation>
+        <translation type="vanished">Pas&amp;uesja</translation>
     </message>
     <message>
         <source>&amp;Last</source>
-        <translation>E &amp;fundit</translation>
+        <translation type="vanished">E &amp;fundit</translation>
     </message>
     <message>
         <source>Remove history</source>
@@ -6091,6 +6461,106 @@ Që të ftoni një shok për një lojë, mund të përdorni zërin e menusë së
         <source>No matches were found</source>
         <translation>S’u gjetën përputhje</translation>
     </message>
+    <message>
+        <source>Back to results</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Continue scanning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cancel request</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Local history</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Server archive</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scan server archive</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Server archive uses advertised full-text search when available. Scan reads bounded MAM pages and matches readable messages locally.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Request cancelled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Local history changed. Refresh to search again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Account is offline. Local history is still available.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Server archive is unavailable while offline or for this selection.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not discover archive capabilities: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This archive does not advertise MAM.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Archive pagination did not advance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loading server archive…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Message context</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 results loaded</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 messages loaded</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Around %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Server full-text search cannot search encrypted message bodies.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Matching readable messages locally, one bounded archive page at a time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Some encrypted messages have no available plaintext and were not searched.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No new visible messages in this batch. Scroll or continue scanning.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scroll to load more.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End of this search.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>HistoryImport</name>
@@ -6151,10 +6621,6 @@ Mund të përzgjidhni ose shpërzgjidhni një kontakt për heqje historiku prej 
         <translation>Përgjigja e arkivit nuk përfshinte indeksin e kërkuar</translation>
     </message>
     <message>
-        <source>Unable to decrypt archived message</source>
-        <translation>S’arrihet të çfshehtëzohet mesazhi i arkivuar</translation>
-    </message>
-    <message>
         <source>Invalid archive page</source>
         <translation>Faqe e pavlefshme e arkivit</translation>
     </message>
@@ -6179,10 +6645,6 @@ Mund të përzgjidhni ose shpërzgjidhni një kontakt për heqje historiku prej 
         <translation>S’u arrit të lexohej mesazhi i arkivit i ruajtur në fshehtinë</translation>
     </message>
     <message>
-        <source>Could not read sent message plaintext</source>
-        <translation>S’u arrit të lexohej teksti i thjeshtë i mesazhit të dërguar</translation>
-    </message>
-    <message>
         <source>Invalid archive message</source>
         <translation>Mesazh i pavlefshëm i arkivit</translation>
     </message>
@@ -6197,6 +6659,18 @@ Mund të përzgjidhni ose shpërzgjidhni një kontakt për heqje historiku prej 
     <message>
         <source>Cached archive positions changed</source>
         <translation>Pozicionet e arkivit të ruajtura në fshehtë ndryshuan</translation>
+    </message>
+    <message>
+        <source>Server archive is unavailable while offline</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not read local message plaintext</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not persist archive search results</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -6723,45 +7197,6 @@ Shënim: Që të punojë si duhet, mundësia options.ui.chat.central-toolbar  du
     </message>
 </context>
 <context>
-    <name>ImageViewer</name>
-    <message>
-        <source>Image</source>
-        <translation>Imazh</translation>
-    </message>
-    <message>
-        <source>All files (*)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Images (%1);;All files (*)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Save image</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Error</source>
-        <translation type="unfinished">Gabim</translation>
-    </message>
-    <message>
-        <source>Could not save the image.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Show in folder</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Copy image</source>
-        <translation type="unfinished">Kopjo imazhin</translation>
-    </message>
-    <message>
-        <source>Save as...</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
     <name>Info</name>
     <message>
         <source>General</source>
@@ -7032,6 +7467,70 @@ Arsye: %1</translation>
         <source>Details</source>
         <translation>Hollësi</translation>
     </message>
+    <message>
+        <source>Device</source>
+        <translation>Pajisje</translation>
+    </message>
+    <message>
+        <source>ID</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Profile</source>
+        <translation>Profil</translation>
+    </message>
+    <message>
+        <source>Trust</source>
+        <translation>Besim</translation>
+    </message>
+    <message>
+        <source>Fingerprint</source>
+        <translation type="unfinished">Shenja gishtash</translation>
+    </message>
+    <message>
+        <source>Do not trust</source>
+        <translation>Mos i zër besë</translation>
+    </message>
+    <message>
+        <source>Copy fingerprint</source>
+        <translation>Kopjo shenja gishtash</translation>
+    </message>
+    <message>
+        <source>Copy legacy fingerprint</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OMEMO</source>
+        <translation>OMEMO</translation>
+    </message>
+    <message>
+        <source>Could not save the trust decision.</source>
+        <translation>Vendimi i besimit nuk mund të ruhej.</translation>
+    </message>
+    <message>
+        <source>This device</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Local</source>
+        <translation>Lokalisht</translation>
+    </message>
+    <message>
+        <source>Own key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unnamed device</source>
+        <translation>Pajisje pa emër</translation>
+    </message>
+    <message>
+        <source> (inactive)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO</source>
+        <translation>OMEMO e vjetër</translation>
+    </message>
 </context>
 <context>
     <name>InvateDialog</name>
@@ -7251,12 +7750,12 @@ të luani lojën me anije. Ai dëshiron të luajë %2.</translation>
         <translation>Lëndë ardhëse e papritur</translation>
     </message>
     <message>
-        <source>Jingle download failed: %s</source>
-        <translation>Shkarkimi Jingle dështoi: %s</translation>
-    </message>
-    <message>
         <source>Jingle file transfer is disabled</source>
         <translation>Shpërngulja e kartelave Jingle është e çaktivizuar</translation>
+    </message>
+    <message>
+        <source>Jingle download failed: %1</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -7336,6 +7835,35 @@ Aktualisht, shtojca është në gjendje të bëjë këto:
 * Aktivizim i klikimit mbi @nick, *tag, #message_id dhe elemente të tjerë kontrolli, për t’i futur në zonën e shkrimit
 
 Shënim: Që të punojë si duhet, mundësia options.html.chat.render    duhet të vihet në true. </translation>
+    </message>
+</context>
+<context>
+    <name>KeySelect</name>
+    <message>
+        <source>Storage Device Browser</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select an identity from a storage device below:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>KeySelectDlg::Private</name>
+    <message>
+        <source>&amp;View</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Looking for devices...</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>KeyStoreModel</name>
+    <message>
+        <source>(not available)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -7535,6 +8063,17 @@ Shënim: Që të punojë si duhet, mundësia options.html.chat.render    duhet t
     </message>
 </context>
 <context>
+    <name>MUCItemsTask</name>
+    <message>
+        <source>Invalid MUC affiliation response</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unexpected affiliation in MUC response</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>MUCJoin</name>
     <message>
         <source>Join Groupchat</source>
@@ -7585,7 +8124,7 @@ Shënim: Që të punojë si duhet, mundësia options.html.chat.render    duhet t
     </message>
     <message>
         <source>Error</source>
-        <translation>Gabim</translation>
+        <translation type="vanished">Gabim</translation>
     </message>
     <message>
         <source>You must fill out the fields in order to join.</source>
@@ -7687,6 +8226,26 @@ Arsye: %1</translation>
     <message>
         <source>Failed to perform operation: </source>
         <translation>S’u arri të kryhej veprimi: </translation>
+    </message>
+    <message>
+        <source>Room membership discovery is unavailable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not retrieve the MUC membership list</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A MUC affiliation entry has no real JID</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Conflicting MUC affiliations for %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The MUC membership snapshot is no longer valid</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -7830,6 +8389,151 @@ Akt(e) ardhës nga:</translation>
         <source>Enable Sounds</source>
         <translation>Aktivizo tingujt</translation>
     </message>
+    <message>
+        <source>CMS Signer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Keyring</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Authorities</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Text:</source>
+        <translation>Tekst:</translation>
+    </message>
+    <message>
+        <source>Signature:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Sign</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Verify</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;File</source>
+        <translation type="unfinished">&amp;Kartelë</translation>
+    </message>
+    <message>
+        <source>Load Identity From &amp;File...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Load Identity From &amp;Storage Device...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Quit</source>
+        <translation>&amp;Dilni</translation>
+    </message>
+    <message>
+        <source>About CMS Signer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Configure &amp;PKCS#11 Modules...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Load &amp;Authority...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;View</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Re&amp;name</source>
+        <translation>Rie&amp;mërtojeni</translation>
+    </message>
+    <message>
+        <source>Rem&amp;ove</source>
+        <translation>&amp;Hiqe</translation>
+    </message>
+    <message>
+        <source>Open File</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>X.509 Identities (*.p12 *.pfx)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>X.509 Certificates (*.pem *.crt)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Gabim</translation>
+    </message>
+    <message>
+        <source>Error opening certificate file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>User added</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This signature was made by a previously unknown user, and so the user has now been added to the keyring as &quot;%1&quot;.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No provider available supporting standard PKCS#11 configuration.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>CMS Signer version %1 by Justin Karneges</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A simple tool for creating and verifying digital signatures.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Using QCA version %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Icons by Jason Kim</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Verify</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Signature verified successfully.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Self-signed certificate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&lt;qt&gt;The signature is made by an unknown user, and the certificate is self-signed.&lt;br&gt;
+&lt;br&gt;
+&lt;nobr&gt;Common Name: %1&lt;/nobr&gt;&lt;br&gt;
+&lt;nobr&gt;SHA1 Fingerprint: %2&lt;/nobr&gt;&lt;br&gt;
+&lt;br&gt;
+Trust the certificate?&lt;/qt&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No support for CMS is available.  Please install an appropriate QCA plugin, such as qca-ossl.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>About PsiMedia</source>
+        <translation type="unfinished">Mbi PsiMedia-n</translation>
+    </message>
 </context>
 <context>
     <name>MamChatWidget</name>
@@ -7892,10 +8596,6 @@ Akt(e) ardhës nga:</translation>
     <message>
         <source>The message was corrected</source>
         <translation>Mesazhi u ndreq</translation>
-    </message>
-    <message>
-        <source>Edited message</source>
-        <translation>Mesazh i ndrequr</translation>
     </message>
     <message>
         <source>Received</source>
@@ -8003,6 +8703,54 @@ Madhësi: %2</translation>
         <source>Remove this message from this device. Cached files are kept.</source>
         <translation>Hiqe këtë mesazh prej kësaj pajisjeje. Kartelat e memorizuara ruhen.</translation>
     </message>
+    <message>
+        <source>Remove selected messages from this device. Cached files are kept.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Retract</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Request retraction for eligible selected messages.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Typing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Waiting for refresh</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Preview image</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Copy file link</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Copy selected messages</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Retract messages</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Only eligible messages will be retracted. Other selected messages are left unchanged.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clear selection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show surrounding messages</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Mattermost::OverlayScrollBarManager</name>
@@ -8013,6 +8761,109 @@ Madhësi: %2</translation>
     <message>
         <source>Scroll to bottom</source>
         <translation>Rrëshqit deri në fund</translation>
+    </message>
+</context>
+<context>
+    <name>MediaViewer</name>
+    <message>
+        <source>Image</source>
+        <translation>Imazh</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Figura</translation>
+    </message>
+    <message>
+        <source>Audio and video</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Other files</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Partially downloaded</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Remote</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Previous</source>
+        <translation>I mëparshmi</translation>
+    </message>
+    <message>
+        <source>Next</source>
+        <translation type="unfinished">Pasuesi</translation>
+    </message>
+    <message>
+        <source>Retry loading this item (including download if needed)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rotate clockwise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Copy image</source>
+        <translation type="unfinished">Kopjo imazhin</translation>
+    </message>
+    <message>
+        <source>Save as…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Full screen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Exit full screen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Media</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loading… %1%</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loading…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>All files (*)</source>
+        <translation>Tërë kartelat (*)</translation>
+    </message>
+    <message>
+        <source>Images (%1);;All files (*)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save image</source>
+        <translation>Ruaje figurën</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Gabim</translation>
+    </message>
+    <message>
+        <source>Could not save the image.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show in folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save as...</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8115,6 +8966,17 @@ Hollësi: %1</translation>
     <message>
         <source>Email</source>
         <translation>Email</translation>
+    </message>
+</context>
+<context>
+    <name>ModuleListModel</name>
+    <message>
+        <source>Module name cannot be blank.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>There is already a module with this name.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8296,6 +9158,18 @@ Hollësi: %1</translation>
         <source>Unexpected HTTP status</source>
         <translation>Gjendje HTTP e papritur</translation>
     </message>
+    <message>
+        <source>Media exceeds the requested size limit</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot store encrypted media</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot retain authenticated media</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>NativeChatThemes</name>
@@ -8427,6 +9301,17 @@ Etiketa: %1</translation>
     </message>
 </context>
 <context>
+    <name>OpenPgpEncryptionProvider</name>
+    <message>
+        <source>OpenPGP (OX)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OpenPGP</source>
+        <translation type="unfinished">OpenPGP</translation>
+    </message>
+</context>
+<context>
     <name>OpenPgpMessaging</name>
     <message>
         <source>Public key &quot;%1&quot; sent</source>
@@ -8522,6 +9407,168 @@ Arsye: %1.</translation>
     <message>
         <source>Please select a key.</source>
         <translation>Ju lutemi, përzgjidhni një kyç.</translation>
+    </message>
+</context>
+<context>
+    <name>OpenPgpSession</name>
+    <message>
+        <source>Legacy OpenPGP protects only the body</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OpenPGP requires a single direct message body</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Assign an OpenPGP key to this contact first</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OpenPGP encryption failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This message is encrypted with OpenPGP.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invalid OpenPGP message</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OpenPGP decryption failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The peer does not support full-content OpenPGP</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Assign OpenPGP keys before sharing encrypted content</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OpenPGP signing and encryption failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invalid signed OpenPGP message</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OpenPGP signature verification failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invalid OpenPGP signcrypt payload or recipient</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The signing key does not match the assigned OpenPGP key and XMPP user ID</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>Operation</name>
+    <message>
+        <source>Validated</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Root CA is marked to reject the specified purpose</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Certificate not trusted for the required purpose</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invalid signature</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invalid CA certificate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invalid certificate purpose</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Certificate is self-signed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Certificate has been revoked</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maximum certificate chain length exceeded</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Certificate has expired</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>CA has expired</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>General certificate validation error</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invalid passphrase.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bad input format.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Signer key is expired.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Signer key is invalid.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypting key is expired.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypting key is untrusted.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypting key is invalid.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Card was needed but not found.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Certificate and private key don&apos;t match.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>General error.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invalid key: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Key not found</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation>I panjohur</translation>
     </message>
 </context>
 <context>
@@ -9151,7 +10198,7 @@ Arsye: %1.</translation>
     </message>
     <message>
         <source>Show previews for links</source>
-        <translation>Shfaq paraparje për lidhje</translation>
+        <translation type="vanished">Shfaq paraparje për lidhje</translation>
     </message>
     <message>
         <source>Show character counter</source>
@@ -9192,6 +10239,34 @@ Arsye: %1.</translation>
     <message>
         <source>Send messages in deprecated XHTML-IM formatting (XEP-0071)</source>
         <translation>Dërgo mesazhet me formatimin e vjetruar XHTML-IM (XEP-0071)</translation>
+    </message>
+    <message>
+        <source>Show media previews in chats</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show media previews in group chats</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Incomplete shared files</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Delete after inactivity:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> days</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Delete now</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Delete inactive incomplete files. Files being played or downloaded are kept.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -10969,11 +12044,11 @@ Emrat e mundësive nuk mund të jenë bosh, të mbarojnë me &apos;.&apos; ose t
     </message>
     <message>
         <source>Show under links to some media content preview of the content. It&apos;s also possible to play audio and video right in chat.</source>
-        <translation>Shfaq nën lidhjet e disa përmbajtjeve mediatike një parapamje të përmbajtjes. Është e mundur edhe të luani audio dhe video drejtpërdrejt te fjalosja.</translation>
+        <translation type="vanished">Shfaq nën lidhjet e disa përmbajtjeve mediatike një parapamje të përmbajtjes. Është e mundur edhe të luani audio dhe video drejtpërdrejt te fjalosja.</translation>
     </message>
     <message>
         <source>Makes Psi show message length counter. Check this if you want to know how long is your message. Can be useful when you&apos;re using SMS transport.</source>
-        <translation>Bën që Psi të shfaqë numëruesin e gjatësisë së mesazhit. Zgjidhni këtë, nëse doni të dini sa i gjatë është mesazhi juaj. Mund të jetë i dobishëm kur përdorni transportin SMS.</translation>
+        <translation type="vanished">Bën që Psi të shfaqë numëruesin e gjatësisë së mesazhit. Zgjidhni këtë, nëse doni të dini sa i gjatë është mesazhi juaj. Mund të jetë i dobishëm kur përdorni transportin SMS.</translation>
     </message>
     <message>
         <source>Never, only when asked</source>
@@ -10984,20 +12059,36 @@ Emrat e mundësive nuk mund të jenë bosh, të mbarojnë me &apos;.&apos; ose t
         <translation>Deri në %1</translation>
     </message>
     <message>
-        <source>Pictures, voice messages and other media from contacts in your roster, and from your own other devices, are downloaded and shown right away up to this size. Larger files and files from anyone else are downloaded only when you ask.</source>
-        <translation>Fotografitë, mesazhet zanore dhe media të tjera prej kontakteve në listën tuaj, si dhe prej pajisjeve tuaja të tjera, shkarkohen dhe shfaqen menjëherë deri në këtë madhësi. Kartelat më të mëdha dhe kartelat prej kujtdo tjetër shkarkohen vetëm kur ju kërkoni.</translation>
-    </message>
-    <message>
         <source>Media in group chats is downloaded and shown right away up to this size, whoever sent it. Larger files are downloaded only when you ask.</source>
         <translation>Media në fjalosjet në grup shkarkohet dhe shfaqet menjëherë deri në këtë madhësi, kushdo që e ka dërguar. Kartelat më të mëdha shkarkohen vetëm kur ju kërkoni.</translation>
     </message>
     <message>
-        <source>If enabled, Psi will display incoming messages formatted in the style specified by the contact by using the deprecated XHTML-IM (XEP-0071)</source>
-        <translation>Nëse aktivizohet, Psi do t&apos;i shfaqë mesazhet hyrëse të formatuara në stilin e përcaktuar nga kontakti, duke përdorur XHTML-IM (XEP-0071) të vjetruar</translation>
+        <source>Deleting incomplete files…</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>If enabled, Psi will send outcoming formatted messages with additional XHTML-IM (XEP-0071). Note: it&apos;s deprecated badly supported.</source>
-        <translation>Nëse aktivizohet, Psi do t&apos;i dërgojë mesazhet dalëse të formatuara me XHTML-IM (XEP-0071) shtesë. Shënim: është i vjetruar dhe mbështetet dobët.</translation>
+        <source>Freed %1. Files in use were kept.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show images and inline audio and video players. When disabled, media is shown as file cards and downloaded only on request.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pictures, voice messages and other media from contacts in your roster, and from your other devices, are downloaded and shown right away up to this size. Larger files and files from anyone else are downloaded only when you ask.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show the number of characters in your message. This can be useful when using an SMS transport.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>If enabled, Psi will display incoming messages using the contact&apos;s formatting, provided through the deprecated XHTML-IM extension (XEP-0071).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>If enabled, Psi will include formatting in outgoing messages using XHTML-IM (XEP-0071). This extension is deprecated and poorly supported.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11213,14 +12304,6 @@ Emrat e mundësive nuk mund të jenë bosh, të mbarojnë me &apos;.&apos; ose t
         <translation>Formësim</translation>
     </message>
     <message>
-        <source>Publishing OMEMO keys…</source>
-        <translation>Po publikohen çelësat OMEMO…</translation>
-    </message>
-    <message>
-        <source>Psi will verify this account&apos;s OMEMO 2 device list and bundles. A broken bundle for this device will be republished. A broken bundle belonging to another device will be retracted and that device will stop receiving new encrypted messages.</source>
-        <translation>Psi do të verifikojë listën e pajisjeve dhe paketat OMEMO 2 të kësaj llogarie. Një paketë e dëmtuar për këtë pajisje do të republikohet. Një paketë e dëmtuar që i përket një pajisjeje tjetër do të tërhiqet dhe ajo pajisje do të ndalojë së marri mesazhe të reja të fshehtëzuara.</translation>
-    </message>
-    <message>
         <source>Checking OMEMO PEP data…</source>
         <translation>Po kontrollohen të dhënat PEP të OMEMO…</translation>
     </message>
@@ -11247,10 +12330,6 @@ Emrat e mundësive nuk mund të jenë bosh, të mbarojnë me &apos;.&apos; ose t
     <message>
         <source>This encryption method does not provide settings for this page.</source>
         <translation>Kjo metodë fshehtëzimi nuk ofron cilësime për këtë faqe.</translation>
-    </message>
-    <message>
-        <source>Ready</source>
-        <translation>Gati</translation>
     </message>
     <message>
         <source>Not set up</source>
@@ -11303,6 +12382,22 @@ Emrat e mundësive nuk mund të jenë bosh, të mbarojnë me &apos;.&apos; ose t
     <message>
         <source>The encryption keys of a call or whiteboard are confirmed with a trusted OMEMO device of the contact, and files are encrypted end to end (JET-OMEMO). Sessions that cannot be protected are refused instead of running unprotected. Contacts whose chat is not encrypted with OMEMO are not affected. Files to OMEMO contacts are encrypted whenever the contact supports it, also without this option.</source>
         <translation>Çelësat e fshehtëzimit të një thirrjeje ose dërrase të bardhë konfirmohen me një pajisje OMEMO të besuar të kontaktit, dhe kartelat fshehtëzohen nga skaji në skaj (JET-OMEMO). Sesionet që nuk mund të mbrohen refuzohen në vend që të ekzekutohen pa mbrojtje. Kontaktet, biseda e të cilëve nuk fshehtëzohet me OMEMO, nuk ndikohen. Kartelat drejtuar kontakteve OMEMO fshehtëzohen sa herë që kontakti e mbështet, edhe pa këtë mundësi.</translation>
+    </message>
+    <message>
+        <source>Published profiles:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Psi will verify this account&apos;s OMEMO 2 device list and bundles. A broken bundle for this device will be republished. Devices with no published bundle in either profile will be removed from the device lists and will stop receiving new encrypted messages.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Manage OMEMO devices and publication</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 — %2</source>
+        <translation>%1 — %2</translation>
     </message>
 </context>
 <context>
@@ -11964,6 +13059,148 @@ Arsyeja: %1.</translation>
     </message>
 </context>
 <context>
+    <name>Pkcs11Config</name>
+    <message>
+        <source>PKCS#11 Module Configuration</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Allow Loading of Root CAs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Allow Protected Authentication</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Log Level:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Remember PIN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Until Session Ends</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>For a Time (in Seconds):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PKCS#11 Modules</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;New</source>
+        <translation>&amp;I ri</translation>
+    </message>
+    <message>
+        <source>Rem&amp;ove</source>
+        <translation>&amp;Hiqe</translation>
+    </message>
+    <message>
+        <source>File</source>
+        <translation type="unfinished">Kartelë</translation>
+    </message>
+    <message>
+        <source>Module File:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Browse For Module File...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Slot Events</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Method:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Determine Automatically</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Trigger</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Polling</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Polling Interval</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No Preference, Use Internal Default</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Custom (in Seconds):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>E thelluar</translation>
+    </message>
+    <message>
+        <source>Certificates Stored As Private Objects</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Private Key Modes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sign</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unwrap</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Decrypt</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sign Recover</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>Pkcs11ConfigDlg::Private</name>
+    <message>
+        <source>Module Configuration</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New Module</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New Module (%1)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select PKCS#11 Module</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PKCS#11 Modules (*.*)</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>PluginInfoDialog</name>
     <message>
         <source>About</source>
@@ -12504,6 +13741,56 @@ I gjithë historiku i mesazheve, cilësimet dhe kartelat e memorizuara do të fs
     </message>
 </context>
 <context>
+    <name>Prompter</name>
+    <message>
+        <source>password</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>passphrase</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PIN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>the &apos;%1&apos; token</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enter %1 for %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enter %1 for %2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enter %1:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please make %1 (of %2) available</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please insert the &apos;%1&apos; token</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 and click OK.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>Prompter::Private</name>
+    <message>
+        <source>Prompt</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>Proxy</name>
     <message>
         <source>Proxy Profiles</source>
@@ -13013,10 +14300,6 @@ Hollësi: %1</translation>
         <translation>Sesioni i zgjedhur i fshehtëzimit nuk është në dispozicion.</translation>
     </message>
     <message>
-        <source>The chat could not create an encryption session.</source>
-        <translation>Fjalosja s’arriti të krijojë sesion fshehtëzimi.</translation>
-    </message>
-    <message>
         <source>The chat encryption session was closed before the message could be retried.</source>
         <translation>Sesioni i fshehtëzimit të fjalosjes u mbyll përpara se mesazhi të mund të riprovohej.</translation>
     </message>
@@ -13039,6 +14322,26 @@ Hollësi: %1</translation>
     <message>
         <source>Group chat whiteboards are not supported yet.</source>
         <translation>Tabelat e fjalosjeve në grup nuk mbulohen ende.</translation>
+    </message>
+    <message>
+        <source>No authenticated real JID for historical MUC sender %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not read cached room message</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot create a room history decryption session</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The encrypted file key was not sent without encryption.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Message NOT sent: %1</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -13373,11 +14676,11 @@ Hollësi: %1</translation>
     </message>
     <message>
         <source>About GStreamer</source>
-        <translation>Rreth GStreamer-it</translation>
+        <translation type="vanished">Rreth GStreamer-it</translation>
     </message>
     <message>
         <source>About &amp;GStreamer</source>
-        <translation>Mbi &amp;GStreamer-in</translation>
+        <translation type="vanished">Mbi &amp;GStreamer-in</translation>
     </message>
     <message>
         <source>Security Plugins</source>
@@ -13519,6 +14822,14 @@ Hollësi: %1</translation>
         <source>Encryption</source>
         <translation>Fshehtëzim</translation>
     </message>
+    <message>
+        <source>About PsiMedia</source>
+        <translation>Mbi PsiMedia-n</translation>
+    </message>
+    <message>
+        <source>About Psi&amp;Media</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>PsiChatDlg</name>
@@ -13613,10 +14924,6 @@ Hollësi: %1</translation>
         <translation>Fshehtëzim: %1</translation>
     </message>
     <message>
-        <source>No encryption</source>
-        <translation>Pa fshehtëzim</translation>
-    </message>
-    <message>
         <source>This encryption method is not available for the selected resource.</source>
         <translation>Kjo metodë fshehtëzimi nuk është në dispozicion për burimin e zgjedhur.</translation>
     </message>
@@ -13695,6 +15002,26 @@ Hollësi: %1</translation>
     <message>
         <source>Could not delete this message locally. Refresh history and try again.</source>
         <translation>S’u arrit të fshihej ky mesazh lokalisht. Rifreskoje historikun dhe riprovoni.</translation>
+    </message>
+    <message>
+        <source>Cannot share files: the selected encryption method is unavailable.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encryption changed while uploading the file. Its key was not sent.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select encryption method</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The encrypted file was uploaded, but secure delivery is unavailable. Its key was not sent.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The chat changed while sending the file. Remaining messages were not sent.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -14157,18 +15484,6 @@ Migrimi është i mundur me Psi-0.15</translation>
         <translation>Rimëkëmbja e sesionit dështoi: %1</translation>
     </message>
     <message>
-        <source>Review OMEMO devices</source>
-        <translation>Shqyrto pajisjet OMEMO</translation>
-    </message>
-    <message>
-        <source>New OMEMO device keys need a trust decision before they can be used for outgoing encrypted messages. Device names are provided by the device owner and, for OMEMO 2, verified against its identity key.</source>
-        <translation>Kyçet e rinj të pajisjeve OMEMO kërkojnë një vendim besimi përpara se të mund të përdoren për mesazhe të fshehtëzuar dalëse. Emrat e pajisjeve jepen prej zotëruesit të pajisjes dhe, për OMEMO 2, verifikohen kundrejt kyçit të identitetit të saj.</translation>
-    </message>
-    <message>
-        <source>Psi could not decrypt a message from this device because the local session is missing. Review the device and explicitly approve creating a new session. Device names are provided by the device owner and, for OMEMO 2, verified against its identity key.</source>
-        <translation>Psi s’arriti të çfshehtëzojë një mesazh prej kësaj pajisjeje, ngaqë mungon sesioni vendas. Shqyrtojeni pajisjen dhe miratoni shprehimisht krijimin e një sesioni të ri. Emrat e pajisjeve jepen prej zotëruesit të pajisjes dhe, për OMEMO 2, verifikohen kundrejt kyçit të identitetit të saj.</translation>
-    </message>
-    <message>
         <source>Device</source>
         <translation>Pajisje</translation>
     </message>
@@ -14205,22 +15520,6 @@ Migrimi është i mundur me Psi-0.15</translation>
         <translation>Emri i pajisjes u verifikua kundrejt këtij kyçi identiteti OMEMO.</translation>
     </message>
     <message>
-        <source>Repair creates a fresh Double Ratchet session and sends an empty OMEMO key exchange. It cannot recover the missed message; the sender must send it again. Distrust prevents session recovery.</source>
-        <translation>Riparimi krijon një sesion të ri Double Ratchet dhe dërgon një shkëmbim kyçesh OMEMO të zbrazët. S’e rikuperon dot mesazhin e humbur; dërguesi duhet ta dërgojë përsëri. Mosbesimi pengon rimëkëmbjen e sesionit.</translation>
-    </message>
-    <message>
-        <source>Trust allows selected contact devices to receive encrypted messages and selected devices of your own account to decrypt message copies. Distrust excludes those devices. Not now leaves them undecided and cancels this encrypted send.</source>
-        <translation>Besimi lejon pajisjet e zgjedhura të kontaktit të marrin mesazhe të fshehtëzuar dhe pajisjet e zgjedhura të llogarisë tuaj të çfshehtëzojnë kopje mesazhesh. Mosbesimi i përjashton ato pajisje. Jo tani i lë të pavendosura dhe anulon këtë dërgim të fshehtëzuar.</translation>
-    </message>
-    <message>
-        <source>Trust marks the selected sender devices as trusted. Distrust marks them as explicitly untrusted. Not now keeps the message visible but leaves the devices undecided.</source>
-        <translation>Besimi i shënjon pajisjet e zgjedhura dërguese si të besuara. Mosbesimi i shënjon si shprehimisht të pabesuara. Jo tani e mban mesazhin të dukshëm, por i lë pajisjet të pavendosura.</translation>
-    </message>
-    <message>
-        <source>Trust selected</source>
-        <translation>Beso të zgjedhurat</translation>
-    </message>
-    <message>
         <source>Trust and repair</source>
         <translation>Beso dhe riparo</translation>
     </message>
@@ -14231,10 +15530,6 @@ Migrimi është i mundur me Psi-0.15</translation>
     <message>
         <source>Distrust selected</source>
         <translation>Mosbeso të zgjedhurat</translation>
-    </message>
-    <message>
-        <source>Distrust device</source>
-        <translation>Mosbeso pajisjen</translation>
     </message>
     <message>
         <source>Not now</source>
@@ -14249,20 +15544,68 @@ Migrimi është i mundur me Psi-0.15</translation>
         <translation>Ujdisja e OMEMO dështoi: %1</translation>
     </message>
     <message>
-        <source>Could not decrypt a message: the encryption session with this device is broken (%1)</source>
-        <translation>S’u çfshehtëzua dot një mesazh: sesioni i fshehtëzimit me këtë pajisje është i dëmtuar (%1)</translation>
+        <source>Review OMEMO devices — %1</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Repair OMEMO session</source>
-        <translation>Riparo sesionin OMEMO</translation>
+        <source>Review new identity keys and session repair requests. Newly discovered devices are added to this list while it is open.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>
-
-This device&apos;s identity key is already trusted. Only its encryption session needs to be repaired.</source>
-        <translation>
-
-Kyçi i identitetit të kësaj pajisjeje është tashmë i besuar. Duhet riparuar vetëm sesioni i saj i fshehtëzimit.</translation>
+        <source>Action</source>
+        <translation>Veprim</translation>
+    </message>
+    <message>
+        <source>Trust / approve selected verifies the checked identities and authorizes session repair only for rows marked for repair. Repair cannot recover the missed message. Not now leaves unresolved identities unchanged.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Trust / approve selected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Verify identity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not decrypt a message: the encryption session with this device may need repair (%1)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The selected encryption method does not support groupchat</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Checking room encryption requirements</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This encryption method requires a members-only room</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This encryption method requires a non-anonymous room</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This account&apos;s server cannot publish OMEMO 2 keys for groupchat</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The OMEMO 2 profile is not ready for groupchat</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No encryption</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 (unavailable)</source>
+        <translation>%1 (nuk është në dispozicion)</translation>
+    </message>
+    <message>
+        <source>The selected encryption method is unavailable.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -14553,6 +15896,53 @@ Doni ta aktivizoni tani atë sesion?</translation>
     <message>
         <source>Clear</source>
         <translation>Spastroje</translation>
+    </message>
+</context>
+<context>
+    <name>PsiRtt::Controller</name>
+    <message>
+        <source>Share text while typing (RTT)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Live text sharing is off. You can enable it at any time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sharing live text. The contact chooses separately whether to share back.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the account to connect.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sharing enabled; the selected encryption method must protect extension content.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Live text delivery paused. Check encryption and trust, then switch sharing off and on to retry.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sharing enabled; sending paused in this conversation mode.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the contact&apos;s active device.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the contact&apos;s live text support.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>When enabled, the other participant can read unfinished text.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (waiting for refresh)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -16161,34 +17551,6 @@ Faleminderit për durimin tuaj.</translation>
         <translation>S’arrihet të fshihet kyçi privat OTR: %1</translation>
     </message>
     <message>
-        <source>Could not start an OTR session.</source>
-        <translation>S’u arrit të niset një sesion OTR.</translation>
-    </message>
-    <message>
-        <source>OTR encryption session was cancelled</source>
-        <translation>Sesioni i fshehtëzimit OTR u anulua</translation>
-    </message>
-    <message>
-        <source>OTR requires a recipient</source>
-        <translation>OTR kërkon një marrës</translation>
-    </message>
-    <message>
-        <source>The OTR session with %1 is not established yet</source>
-        <translation>Sesioni OTR me %1 s’është vendosur ende</translation>
-    </message>
-    <message>
-        <source>Could not encrypt the message with OTR</source>
-        <translation>S’u arrit të fshehtëzohet mesazhi me OTR</translation>
-    </message>
-    <message>
-        <source>OTR decryption session was cancelled</source>
-        <translation>Sesioni i çfshehtëzimit OTR u anulua</translation>
-    </message>
-    <message>
-        <source>The stanza was not a valid OTR message</source>
-        <translation>Rrëkeza nuk qe një mesazh OTR i vlefshëm</translation>
-    </message>
-    <message>
         <source>OTR</source>
         <translation>OTR</translation>
     </message>
@@ -16225,10 +17587,6 @@ Faleminderit për durimin tuaj.</translation>
         <translation>Ruaj kartelën</translation>
     </message>
     <message>
-        <source>No download source</source>
-        <translation>S’ka burim shkarkimi</translation>
-    </message>
-    <message>
         <source>Transferring, end-to-end encrypted</source>
         <translation>Po shpërngulet, e fshehtëzuar skaj-për-skaj</translation>
     </message>
@@ -16259,6 +17617,70 @@ Faleminderit për durimin tuaj.</translation>
     <message>
         <source>Downloading…</source>
         <translation>Duke shkarkuar…</translation>
+    </message>
+    <message>
+        <source>Local image is missing or too large</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot decode image</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unsupported image dimensions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Image file unavailable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot open encrypted media</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Media authentication failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot verify media checksum</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Media checksum mismatch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Legacy fingerprint (Curve25519): %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Server capabilities unknown</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unavailable locally</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unavailable on this server</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Awaiting publication</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Publishing keys…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Ready</source>
+        <translation>Gati</translation>
+    </message>
+    <message>
+        <source>Publication failed</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -17291,6 +18713,14 @@ Arsye: %1</translation>
     </message>
 </context>
 <context>
+    <name>SignOperation</name>
+    <message>
+        <source>Error during sign operation.
+Reason: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>SkinsPlugin</name>
     <message>
         <source>Form</source>
@@ -17298,11 +18728,11 @@ Arsye: %1</translation>
     </message>
     <message>
         <source>Preview skin</source>
-        <translation>Bëni paraparje të lëkurçes</translation>
+        <translation type="vanished">Bëni paraparje të lëkurçes</translation>
     </message>
     <message>
         <source>Preview</source>
-        <translation>Paraparje</translation>
+        <translation type="vanished">Paraparje</translation>
     </message>
     <message>
         <source>Update skins list</source>
@@ -17314,11 +18744,11 @@ Arsye: %1</translation>
     </message>
     <message>
         <source>Apply selected skin</source>
-        <translation>Apliko lëkurçen e përzgjedhur</translation>
+        <translation type="vanished">Apliko lëkurçen e përzgjedhur</translation>
     </message>
     <message>
         <source>Apply</source>
-        <translation>Aplikoje</translation>
+        <translation type="vanished">Aplikoje</translation>
     </message>
     <message>
         <source>Open skin file</source>
@@ -17330,11 +18760,11 @@ Arsye: %1</translation>
     </message>
     <message>
         <source>Remove selected skin</source>
-        <translation>Hiqe lëkurçen e përzgjedhur</translation>
+        <translation type="vanished">Hiqe lëkurçen e përzgjedhur</translation>
     </message>
     <message>
         <source>Remove</source>
-        <translation>Hiqe</translation>
+        <translation type="vanished">Hiqe</translation>
     </message>
     <message>
         <source>Save</source>
@@ -17398,7 +18828,7 @@ Arsye: %1</translation>
     </message>
     <message>
         <source>Can&apos;t save the skin!</source>
-        <translation>S’ruhet dot lëkurçja!</translation>
+        <translation type="vanished">S’ruhet dot lëkurçja!</translation>
     </message>
     <message>
         <source>Delete skin</source>
@@ -17438,7 +18868,7 @@ Kjo lejon që krejt cilësimet (ikona, rregullimi i panelit të mjeteve) të mer
     </message>
     <message>
         <source>Name</source>
-        <translation type="unfinished">Emër</translation>
+        <translation>Emër</translation>
     </message>
     <message>
         <source>Author</source>
@@ -17446,11 +18876,11 @@ Kjo lejon që krejt cilësimet (ikona, rregullimi i panelit të mjeteve) të mer
     </message>
     <message>
         <source>Version</source>
-        <translation type="unfinished">Version</translation>
+        <translation>Version</translation>
     </message>
     <message>
         <source>Actions</source>
-        <translation type="unfinished">Veprime</translation>
+        <translation>Veprime</translation>
     </message>
     <message>
         <source>Overwrite selected skin with the current settings</source>
@@ -17490,6 +18920,10 @@ Kjo lejon që krejt cilësimet (ikona, rregullimi i panelit të mjeteve) të mer
     </message>
     <message>
         <source>Reset %1 CSS-related option(s) to default values.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Do you want to apply %1 skin?</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -18341,6 +19775,19 @@ Shpresojmë ta shijoni përdorimin e tij aq sa shijuam ne krijimin e tij!
     </message>
 </context>
 <context>
+    <name>VerifyOperation</name>
+    <message>
+        <source>Error during verify operation.
+Reason: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Verification failed!
+Reason: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>VideoStatusChanger</name>
     <message>
         <source>This plugin is designed to set the custom status when you watching the video in selected video players. 
@@ -19072,6 +20519,13 @@ Në skedën e parë caktohet një listë kontaktesh, gjendja e të cilëve ndiqe
     </message>
 </context>
 <context>
+    <name>XMPP::EncryptionManager</name>
+    <message>
+        <source>The selected encryption method is unavailable.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>XMPP::Features::FeatureName</name>
     <message>
         <source>ERROR: Incorrect usage of Features class</source>
@@ -19193,6 +20647,17 @@ Në skedën e parë caktohet një listë kontaktesh, gjendja e të cilëve ndiqe
     <message>
         <source>Too many pending serverless messages or connections.</source>
         <translation>Shumë mesazhe ose lidhje pa shërbyes në pritje.</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::OmemoEncryption</name>
+    <message>
+        <source>No OMEMO profile is ready. Check the account&apos;s OMEMO setup.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No ready OMEMO profile is shared with the recipient.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -20005,7 +21470,11 @@ Duhet të mirëfilltësoni edhe %1 duke bërë pyetjen tuaj.</translation>
     </message>
     <message>
         <source>OTR encryption policy</source>
-        <translation>Rregulla fshehtëzimi OTR</translation>
+        <translation type="vanished">Rregulla fshehtëzimi OTR</translation>
+    </message>
+    <message>
+        <source>OTR policy for all accounts</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -20076,6 +21545,76 @@ Duhet të mirëfilltësoni edhe %1 duke bërë pyetjen tuaj.</translation>
     </message>
 </context>
 <context>
+    <name>psiotr::OtrEncryptionProvider</name>
+    <message>
+        <source>The OTR session ended</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OTR negotiation was cancelled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not encrypt the message with OTR</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OTR is disabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The OTR account is unavailable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The peer did not establish an OTR session</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not start the OTR session</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>psiotr::OtrEncryptionProvider::Session</name>
+    <message>
+        <source>OTR requires the session&apos;s selected recipient</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OTR requires a direct message for the selected endpoint</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OTR full-content delivery requires a compatible secure RTT peer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not encrypt the RTT packet with OTR</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Missing encrypted body fallback</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OTR can encrypt only a single direct message text body</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OTR is disabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The message sender does not match the OTR session</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The stanza was not a valid OTR message</source>
+        <translation>Rrëkeza nuk qe një mesazh OTR i vlefshëm</translation>
+    </message>
+</context>
+<context>
     <name>psiotr::PrivKeyWidget</name>
     <message>
         <source>Generate new key</source>
@@ -20091,19 +21630,19 @@ Duhet të mirëfilltësoni edhe %1 duke bërë pyetjen tuaj.</translation>
     </message>
     <message>
         <source>Are you sure you want to delete the following key?</source>
-        <translation>Jeni i sigurt se doni të fshihet kyçi vijues?</translation>
+        <translation type="vanished">Jeni i sigurt se doni të fshihet kyçi vijues?</translation>
     </message>
     <message>
         <source>Account: </source>
-        <translation>Llogari: </translation>
+        <translation type="vanished">Llogari: </translation>
     </message>
     <message>
         <source>Fingerprint: </source>
-        <translation>Shenja Gishtash: </translation>
+        <translation type="vanished">Shenja Gishtash: </translation>
     </message>
     <message>
         <source>Are you sure you want to overwrite the following key?</source>
-        <translation>Jeni i sigurt se doni të mbishkruhet kyçi vijues?</translation>
+        <translation type="vanished">Jeni i sigurt se doni të mbishkruhet kyçi vijues?</translation>
     </message>
     <message>
         <source>Delete</source>
@@ -20116,6 +21655,18 @@ Duhet të mirëfilltësoni edhe %1 duke bërë pyetjen tuaj.</translation>
     <message>
         <source>Confirm action</source>
         <translation>Ripohoni veprimin</translation>
+    </message>
+    <message>
+        <source>Delete the OTR key for %1?
+
+Fingerprint: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Replace the OTR key for %1?
+
+Fingerprint: %2</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

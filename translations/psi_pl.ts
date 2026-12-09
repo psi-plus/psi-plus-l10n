@@ -1690,6 +1690,14 @@ To invite a friend for a game, you can use contact menu item or the button on th
         <source>Name:</source>
         <translation>Nazwa:</translation>
     </message>
+    <message>
+        <source>Keep local message history</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Store this room\&apos;s messages on this device when account history logging is enabled.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BookmarkManageDlg</name>
@@ -1996,6 +2004,147 @@ Turn on your camera or share your screen</source>
     </message>
 </context>
 <context>
+    <name>CertItemPrivateLoaderPrivate</name>
+    <message>
+        <source>Error</source>
+        <translation>Błąd</translation>
+    </message>
+    <message>
+        <source>Error accessing private key.
+Reason: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>CertItemStore</name>
+    <message>
+        <source>(not usable)</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>CertItemStorePrivate</name>
+    <message>
+        <source>Incorrect passphrase.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unable to open or read file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unable to decode format.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Błąd</translation>
+    </message>
+    <message>
+        <source>Error importing certificate and private key.
+Reason: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>CertView</name>
+    <message>
+        <source>View Certificate</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>CertViewDlg</name>
+    <message>
+        <source>Common Name (CN)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Email Address</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PKCS#9 Email Address</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Organization (O)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Organizational Unit (OU)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Locality (L)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>State (ST)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Country Code (C)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Incorporation Locality</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Incorporation State</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Incorporation Country</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>URI</source>
+        <translation>URI</translation>
+    </message>
+    <message>
+        <source>Domain Name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>IP Adddress</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>XMPP Address (JID)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Serial Number: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Subject</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Issuer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Validity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Not before: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Not after:  %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>CertificateDisplay</name>
     <message>
         <source>Certificate Information</source>
@@ -2214,6 +2363,10 @@ Czy nadal chcesz zamknąć to okno?</translation>
         <source>%1 encryption is enabled</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Message NOT sent: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>ChatEdit</name>
@@ -2246,6 +2399,37 @@ Czy nadal chcesz zamknąć to okno?</translation>
     </message>
     <message>
         <source>Reply to %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>ChatMediaViewerSource</name>
+    <message>
+        <source>Account closed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Chat media history unavailable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot read chat media</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This media is not in locally indexed chat history</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This file is no longer in the loaded chat messages</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Media source unavailable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Image exceeds the requested size limit</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -3497,6 +3681,10 @@ Kontynuować?</translation>
         <source>Unable to decrypt archived message</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>This message was not encrypted for your device</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>EditItemDlg</name>
@@ -4578,6 +4766,18 @@ osiągalny. Jeśli jesteś za firewallem, to upewnij się
         <source>requires compliant client</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Require encrypted file transfer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Require an encrypted file source. In an encrypted chat, HTTP uploads remain encrypted even when this option is unchecked.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The file is unavailable for sharing</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>FileShareDownloader</name>
@@ -4585,11 +4785,49 @@ osiągalny. Jeśli jesteś za firewallem, to upewnij się
         <source>The file is larger than the automatic download limit</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Media exceeds the requested size limit</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>FileShareDownloader::Private</name>
     <message>
         <source>Download sources are not given</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>FileSharingDeviceOpener</name>
+    <message>
+        <source>Copy link</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Copy video link</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Download the complete file before playing it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>FileSharingItem</name>
+    <message>
+        <source>The file is unavailable for sharing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The file is already being published</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The file has no usable content metadata</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No usable file source</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -4623,6 +4861,10 @@ osiągalny. Jeśli jesteś za firewallem, to upewnij się
         <source>Incomplete media download</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Cannot start file download</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>FileSharingPublication</name>
@@ -4647,7 +4889,39 @@ osiągalny. Jeśli jesteś za firewallem, to upewnij się
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Failed to publish on HttpUpload service: %1</source>
+        <source>The account is unavailable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>HTTP upload service is unavailable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypted file publication is unavailable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The file is too large for encrypted HTTP upload</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot read the file for encrypted upload</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>HTTP upload did not finish</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>HTTP upload failed: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypted file sharing requires an HTTPS download URL</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The encrypted HTTP URL is invalid</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -5299,6 +5573,90 @@ Przyczyna: %1</translation>
         <source>Archive response omitted the requested index</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Could not retract a message as moderator: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not decrypt %1 message from %2: %3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encryption</source>
+        <translation>Kodowanie</translation>
+    </message>
+    <message>
+        <source>The room topic was not sent: no active XMPP stream.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Keep local message history</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Store this room&apos;s messages on this device when account history logging is enabled.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot share files: the selected room encryption method is unavailable.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encryption changed while uploading the file. Its key was not sent.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select encryption method</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypted file was uploaded, but the room is not ready for secure delivery. Its key was not sent.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Room membership or encryption policy changed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The room is not connected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encryption: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encryption: %1 (%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The room encryption selection changed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The room has no known member JIDs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: the room encryption policy changed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: no active XMPP stream</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: the room encryption session is unavailable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypted messages cannot be read by the following absent members because they have no published encryption devices: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>GCMainDlg::Private</name>
@@ -5312,6 +5670,14 @@ Przyczyna: %1</translation>
     </message>
     <message>
         <source>Room membership lost; attempting to rejoin.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Room Topic</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The room topic is not end-to-end encrypted. Send it anyway?</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -5883,6 +6249,10 @@ To invite a friend for a game, you can use contact menu item or the button on th
         <source>Any Script</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>The room topic is not end-to-end encrypted.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>HTMLTextMenu</name>
@@ -5962,19 +6332,19 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>&amp;First</source>
-        <translation>&amp;Wczesniejsze</translation>
+        <translation type="vanished">&amp;Wczesniejsze</translation>
     </message>
     <message>
         <source>&amp;Previous</source>
-        <translation>&amp;Poprzednie</translation>
+        <translation type="vanished">&amp;Poprzednie</translation>
     </message>
     <message>
         <source>&amp;Next</source>
-        <translation>&amp;Następne</translation>
+        <translation type="vanished">&amp;Następne</translation>
     </message>
     <message>
         <source>&amp;Last</source>
-        <translation>&amp;Późniejsze</translation>
+        <translation type="vanished">&amp;Późniejsze</translation>
     </message>
     <message>
         <source>Remove history</source>
@@ -6064,6 +6434,106 @@ To invite a friend for a game, you can use contact menu item or the button on th
         <source>No matches were found</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Back to results</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Continue scanning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cancel request</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Local history</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Server archive</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scan server archive</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Server archive uses advertised full-text search when available. Scan reads bounded MAM pages and matches readable messages locally.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Request cancelled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Local history changed. Refresh to search again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Account is offline. Local history is still available.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Server archive is unavailable while offline or for this selection.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not discover archive capabilities: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This archive does not advertise MAM.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Archive pagination did not advance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loading server archive…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Message context</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 results loaded</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 messages loaded</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Around %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Server full-text search cannot search encrypted message bodies.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Matching readable messages locally, one bounded archive page at a time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Some encrypted messages have no available plaintext and were not searched.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No new visible messages in this batch. Scroll or continue scanning.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scroll to load more.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End of this search.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>HistoryImport</name>
@@ -6124,10 +6594,6 @@ Można zaznaczyć lub odznaczyć kontakt do usunięcia historii z poziomu menu k
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Unable to decrypt archived message</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Invalid archive page</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6152,10 +6618,6 @@ Można zaznaczyć lub odznaczyć kontakt do usunięcia historii z poziomu menu k
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Could not read sent message plaintext</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Invalid archive message</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6169,6 +6631,18 @@ Można zaznaczyć lub odznaczyć kontakt do usunięcia historii z poziomu menu k
     </message>
     <message>
         <source>Cached archive positions changed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Server archive is unavailable while offline</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not read local message plaintext</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not persist archive search results</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -6695,45 +7169,6 @@ Nota: Do poprawnej pracy opcja: options.ui.chat.central-toolbar musi mieć warto
     </message>
 </context>
 <context>
-    <name>ImageViewer</name>
-    <message>
-        <source>Image</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>All files (*)</source>
-        <translation type="unfinished">Wszystkie pliki (*.*)</translation>
-    </message>
-    <message>
-        <source>Images (%1);;All files (*)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Save image</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Error</source>
-        <translation type="unfinished">Błąd</translation>
-    </message>
-    <message>
-        <source>Could not save the image.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Show in folder</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Copy image</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Save as...</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
     <name>Info</name>
     <message>
         <source>General</source>
@@ -7003,6 +7438,70 @@ Reason: %1</source>
         <source>Details</source>
         <translation>Szczegóły</translation>
     </message>
+    <message>
+        <source>Device</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>ID</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Profile</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Trust</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fingerprint</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Do not trust</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Copy fingerprint</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Copy legacy fingerprint</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OMEMO</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not save the trust decision.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This device</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Local</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Own key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unnamed device</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (inactive)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>InvateDialog</name>
@@ -7221,11 +7720,11 @@ to play battleship. He wants to play %2.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Jingle download failed: %s</source>
+        <source>Jingle file transfer is disabled</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Jingle file transfer is disabled</source>
+        <source>Jingle download failed: %1</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -7299,6 +7798,35 @@ Currently, the plugin is able to:
 * Enable clickable @nick, *tag, #message_id and other control elements to insert them into the typing area
 
 Note: To work correctly, the option options.html.chat.render    must be set to true. </source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>KeySelect</name>
+    <message>
+        <source>Storage Device Browser</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select an identity from a storage device below:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>KeySelectDlg::Private</name>
+    <message>
+        <source>&amp;View</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Looking for devices...</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>KeyStoreModel</name>
+    <message>
+        <source>(not available)</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -7499,6 +8027,17 @@ Note: To work correctly, the option options.html.chat.render    must be set to t
     </message>
 </context>
 <context>
+    <name>MUCItemsTask</name>
+    <message>
+        <source>Invalid MUC affiliation response</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unexpected affiliation in MUC response</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>MUCJoin</name>
     <message>
         <source>Join Groupchat</source>
@@ -7549,7 +8088,7 @@ Note: To work correctly, the option options.html.chat.render    must be set to t
     </message>
     <message>
         <source>Error</source>
-        <translation>Błąd</translation>
+        <translation type="vanished">Błąd</translation>
     </message>
     <message>
         <source>You must fill out the fields in order to join.</source>
@@ -7651,6 +8190,26 @@ Przyczyna: %1</translation>
     <message>
         <source>Failed to perform operation: </source>
         <translation>Nie udało się wykonać operacji: </translation>
+    </message>
+    <message>
+        <source>Room membership discovery is unavailable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not retrieve the MUC membership list</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A MUC affiliation entry has no real JID</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Conflicting MUC affiliations for %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The MUC membership snapshot is no longer valid</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -7794,6 +8353,151 @@ Przychodzące zdarzenie(a) od:</translation>
         <source>Enable Sounds</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>CMS Signer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Keyring</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Authorities</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Text:</source>
+        <translation>Tekst:</translation>
+    </message>
+    <message>
+        <source>Signature:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Sign</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Verify</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;File</source>
+        <translation type="unfinished">&amp;Plik</translation>
+    </message>
+    <message>
+        <source>Load Identity From &amp;File...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Load Identity From &amp;Storage Device...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Quit</source>
+        <translation>i wyjdź</translation>
+    </message>
+    <message>
+        <source>About CMS Signer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Configure &amp;PKCS#11 Modules...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Load &amp;Authority...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;View</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Re&amp;name</source>
+        <translation>Zmień &amp;nazwę</translation>
+    </message>
+    <message>
+        <source>Rem&amp;ove</source>
+        <translation>&amp;Usuń</translation>
+    </message>
+    <message>
+        <source>Open File</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>X.509 Identities (*.p12 *.pfx)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>X.509 Certificates (*.pem *.crt)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Błąd</translation>
+    </message>
+    <message>
+        <source>Error opening certificate file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>User added</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This signature was made by a previously unknown user, and so the user has now been added to the keyring as &quot;%1&quot;.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No provider available supporting standard PKCS#11 configuration.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>CMS Signer version %1 by Justin Karneges</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A simple tool for creating and verifying digital signatures.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Using QCA version %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Icons by Jason Kim</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Verify</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Signature verified successfully.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Self-signed certificate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&lt;qt&gt;The signature is made by an unknown user, and the certificate is self-signed.&lt;br&gt;
+&lt;br&gt;
+&lt;nobr&gt;Common Name: %1&lt;/nobr&gt;&lt;br&gt;
+&lt;nobr&gt;SHA1 Fingerprint: %2&lt;/nobr&gt;&lt;br&gt;
+&lt;br&gt;
+Trust the certificate?&lt;/qt&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No support for CMS is available.  Please install an appropriate QCA plugin, such as qca-ossl.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>About PsiMedia</source>
+        <translation type="unfinished">O PsiMedia</translation>
+    </message>
 </context>
 <context>
     <name>MamChatWidget</name>
@@ -7855,10 +8559,6 @@ Przychodzące zdarzenie(a) od:</translation>
     </message>
     <message>
         <source>The message was corrected</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Edited message</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -7966,6 +8666,54 @@ Size: %2</source>
         <source>Remove this message from this device. Cached files are kept.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Remove selected messages from this device. Cached files are kept.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Retract</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Request retraction for eligible selected messages.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Typing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Waiting for refresh</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Preview image</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Copy file link</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Copy selected messages</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Retract messages</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Only eligible messages will be retracted. Other selected messages are left unchanged.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clear selection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show surrounding messages</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Mattermost::OverlayScrollBarManager</name>
@@ -7975,6 +8723,109 @@ Size: %2</source>
     </message>
     <message>
         <source>Scroll to bottom</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>MediaViewer</name>
+    <message>
+        <source>Image</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Audio and video</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Other files</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Partially downloaded</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Remote</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Previous</source>
+        <translation>Poprzedni</translation>
+    </message>
+    <message>
+        <source>Next</source>
+        <translation type="unfinished">Następny</translation>
+    </message>
+    <message>
+        <source>Retry loading this item (including download if needed)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rotate clockwise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Copy image</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save as…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Full screen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Exit full screen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Media</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loading… %1%</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loading…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>All files (*)</source>
+        <translation>Wszystkie pliki (*.*)</translation>
+    </message>
+    <message>
+        <source>Images (%1);;All files (*)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save image</source>
+        <translation>Zapisz obraz</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Błąd</translation>
+    </message>
+    <message>
+        <source>Could not save the image.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show in folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save as...</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -8076,6 +8927,17 @@ Details: %1</source>
     </message>
     <message>
         <source>Email</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>ModuleListModel</name>
+    <message>
+        <source>Module name cannot be blank.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>There is already a module with this name.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -8258,6 +9120,18 @@ Details: %1</source>
         <source>Unexpected HTTP status</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Media exceeds the requested size limit</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot store encrypted media</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot retain authenticated media</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>NativeChatThemes</name>
@@ -8389,6 +9263,17 @@ Etykiety: %1</translation>
     </message>
 </context>
 <context>
+    <name>OpenPgpEncryptionProvider</name>
+    <message>
+        <source>OpenPGP (OX)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OpenPGP</source>
+        <translation type="unfinished">OpenPGP</translation>
+    </message>
+</context>
+<context>
     <name>OpenPgpMessaging</name>
     <message>
         <source>Public key &quot;%1&quot; sent</source>
@@ -8484,6 +9369,168 @@ Przyczyna: %1.</translation>
     <message>
         <source>Please select a key.</source>
         <translation>Proszę wybrać klucz.</translation>
+    </message>
+</context>
+<context>
+    <name>OpenPgpSession</name>
+    <message>
+        <source>Legacy OpenPGP protects only the body</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OpenPGP requires a single direct message body</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Assign an OpenPGP key to this contact first</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OpenPGP encryption failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This message is encrypted with OpenPGP.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invalid OpenPGP message</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OpenPGP decryption failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The peer does not support full-content OpenPGP</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Assign OpenPGP keys before sharing encrypted content</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OpenPGP signing and encryption failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invalid signed OpenPGP message</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OpenPGP signature verification failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invalid OpenPGP signcrypt payload or recipient</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The signing key does not match the assigned OpenPGP key and XMPP user ID</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>Operation</name>
+    <message>
+        <source>Validated</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Root CA is marked to reject the specified purpose</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Certificate not trusted for the required purpose</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invalid signature</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invalid CA certificate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invalid certificate purpose</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Certificate is self-signed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Certificate has been revoked</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maximum certificate chain length exceeded</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Certificate has expired</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>CA has expired</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>General certificate validation error</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invalid passphrase.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bad input format.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Signer key is expired.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Signer key is invalid.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypting key is expired.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypting key is untrusted.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encrypting key is invalid.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Card was needed but not found.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Certificate and private key don&apos;t match.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>General error.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invalid key: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Key not found</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9113,10 +10160,6 @@ nawet jeśli okno rozmowy jest już otwarte</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Show previews for links</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Show character counter</source>
         <translation>Pokazuj licznik znaków</translation>
     </message>
@@ -9154,6 +10197,34 @@ nawet jeśli okno rozmowy jest już otwarte</translation>
     </message>
     <message>
         <source>Send messages in deprecated XHTML-IM formatting (XEP-0071)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show media previews in chats</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show media previews in group chats</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Incomplete shared files</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Delete after inactivity:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> days</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Delete now</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Delete inactive incomplete files. Files being played or downloaded are kept.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -10924,12 +11995,8 @@ Nazwa nie może być pusta, zakończona &apos;.&apos; lub zawierać &apos;..&apo
         <translation>Powoduje, że Psi będzie otwierać nowe rozmowy na kartach jednego okna rozmowy.</translation>
     </message>
     <message>
-        <source>Show under links to some media content preview of the content. It&apos;s also possible to play audio and video right in chat.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Makes Psi show message length counter. Check this if you want to know how long is your message. Can be useful when you&apos;re using SMS transport.</source>
-        <translation>Powoduje, że Psi pokazuje licznik długości wiadomości. Zaznacz tę opcję, jeżeli chcesz na bieżąco śledzić długość wpisywanej wiadomości. Może to być użyteczne jeżeli korzystasz z transportu SMS.</translation>
+        <translation type="vanished">Powoduje, że Psi pokazuje licznik długości wiadomości. Zaznacz tę opcję, jeżeli chcesz na bieżąco śledzić długość wpisywanej wiadomości. Może to być użyteczne jeżeli korzystasz z transportu SMS.</translation>
     </message>
     <message>
         <source>Never, only when asked</source>
@@ -10940,19 +12007,35 @@ Nazwa nie może być pusta, zakończona &apos;.&apos; lub zawierać &apos;..&apo
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Pictures, voice messages and other media from contacts in your roster, and from your own other devices, are downloaded and shown right away up to this size. Larger files and files from anyone else are downloaded only when you ask.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Media in group chats is downloaded and shown right away up to this size, whoever sent it. Larger files are downloaded only when you ask.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>If enabled, Psi will display incoming messages formatted in the style specified by the contact by using the deprecated XHTML-IM (XEP-0071)</source>
+        <source>Deleting incomplete files…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>If enabled, Psi will send outcoming formatted messages with additional XHTML-IM (XEP-0071). Note: it&apos;s deprecated badly supported.</source>
+        <source>Freed %1. Files in use were kept.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show images and inline audio and video players. When disabled, media is shown as file cards and downloaded only on request.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pictures, voice messages and other media from contacts in your roster, and from your other devices, are downloaded and shown right away up to this size. Larger files and files from anyone else are downloaded only when you ask.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show the number of characters in your message. This can be useful when using an SMS transport.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>If enabled, Psi will display incoming messages using the contact&apos;s formatting, provided through the deprecated XHTML-IM extension (XEP-0071).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>If enabled, Psi will include formatting in outgoing messages using XHTML-IM (XEP-0071). This extension is deprecated and poorly supported.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -11169,14 +12252,6 @@ Nazwa nie może być pusta, zakończona &apos;.&apos; lub zawierać &apos;..&apo
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Publishing OMEMO keys…</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Psi will verify this account&apos;s OMEMO 2 device list and bundles. A broken bundle for this device will be republished. A broken bundle belonging to another device will be retracted and that device will stop receiving new encrypted messages.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Checking OMEMO PEP data…</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11203,10 +12278,6 @@ Nazwa nie może być pusta, zakończona &apos;.&apos; lub zawierać &apos;..&apo
     <message>
         <source>This encryption method does not provide settings for this page.</source>
         <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Ready</source>
-        <translation>Gotowy</translation>
     </message>
     <message>
         <source>Not set up</source>
@@ -11258,6 +12329,22 @@ Nazwa nie może być pusta, zakończona &apos;.&apos; lub zawierać &apos;..&apo
     </message>
     <message>
         <source>The encryption keys of a call or whiteboard are confirmed with a trusted OMEMO device of the contact, and files are encrypted end to end (JET-OMEMO). Sessions that cannot be protected are refused instead of running unprotected. Contacts whose chat is not encrypted with OMEMO are not affected. Files to OMEMO contacts are encrypted whenever the contact supports it, also without this option.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Published profiles:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Psi will verify this account&apos;s OMEMO 2 device list and bundles. A broken bundle for this device will be republished. Devices with no published bundle in either profile will be removed from the device lists and will stop receiving new encrypted messages.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Manage OMEMO devices and publication</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 — %2</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -11920,6 +13007,148 @@ Przyczyna: %1.</translation>
     </message>
 </context>
 <context>
+    <name>Pkcs11Config</name>
+    <message>
+        <source>PKCS#11 Module Configuration</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Allow Loading of Root CAs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Allow Protected Authentication</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Log Level:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Remember PIN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Until Session Ends</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>For a Time (in Seconds):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PKCS#11 Modules</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;New</source>
+        <translation>&amp;Nowe</translation>
+    </message>
+    <message>
+        <source>Rem&amp;ove</source>
+        <translation>&amp;Usuń</translation>
+    </message>
+    <message>
+        <source>File</source>
+        <translation type="unfinished">Plik</translation>
+    </message>
+    <message>
+        <source>Module File:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Browse For Module File...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Slot Events</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Method:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Determine Automatically</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Trigger</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Polling</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Polling Interval</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No Preference, Use Internal Default</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Custom (in Seconds):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>Zaawansowane</translation>
+    </message>
+    <message>
+        <source>Certificates Stored As Private Objects</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Private Key Modes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sign</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unwrap</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Decrypt</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sign Recover</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>Pkcs11ConfigDlg::Private</name>
+    <message>
+        <source>Module Configuration</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New Module</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New Module (%1)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select PKCS#11 Module</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PKCS#11 Modules (*.*)</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>PluginInfoDialog</name>
     <message>
         <source>About</source>
@@ -12458,6 +13687,56 @@ All of its message history, settings, and cached files will be deleted.</source>
     </message>
 </context>
 <context>
+    <name>Prompter</name>
+    <message>
+        <source>password</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>passphrase</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PIN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>the &apos;%1&apos; token</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enter %1 for %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enter %1 for %2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enter %1:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please make %1 (of %2) available</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please insert the &apos;%1&apos; token</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 and click OK.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>Prompter::Private</name>
+    <message>
+        <source>Prompt</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>Proxy</name>
     <message>
         <source>Proxy Profiles</source>
@@ -12967,10 +14246,6 @@ Szczegóły: %1</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>The chat could not create an encryption session.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>The chat encryption session was closed before the message could be retried.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12992,6 +14267,26 @@ Szczegóły: %1</translation>
     </message>
     <message>
         <source>Group chat whiteboards are not supported yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No authenticated real JID for historical MUC sender %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not read cached room message</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot create a room history decryption session</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The encrypted file key was not sent without encryption.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Message NOT sent: %1</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -13327,11 +14622,11 @@ Szczegóły: %1</translation>
     </message>
     <message>
         <source>About GStreamer</source>
-        <translation>O GStreamer</translation>
+        <translation type="vanished">O GStreamer</translation>
     </message>
     <message>
         <source>About &amp;GStreamer</source>
-        <translation>O &amp;GStreamer</translation>
+        <translation type="vanished">O &amp;GStreamer</translation>
     </message>
     <message>
         <source>Security Plugins</source>
@@ -13473,6 +14768,14 @@ Szczegóły: %1</translation>
         <source>Encryption</source>
         <translation>Kodowanie</translation>
     </message>
+    <message>
+        <source>About PsiMedia</source>
+        <translation type="unfinished">O PsiMedia</translation>
+    </message>
+    <message>
+        <source>About Psi&amp;Media</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>PsiChatDlg</name>
@@ -13567,10 +14870,6 @@ Szczegóły: %1</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>No encryption</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>This encryption method is not available for the selected resource.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13648,6 +14947,26 @@ Szczegóły: %1</translation>
     </message>
     <message>
         <source>Could not delete this message locally. Refresh history and try again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot share files: the selected encryption method is unavailable.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Encryption changed while uploading the file. Its key was not sent.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select encryption method</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The encrypted file was uploaded, but secure delivery is unavailable. Its key was not sent.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The chat changed while sending the file. Remaining messages were not sent.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -14108,18 +15427,6 @@ Migration is possible with Psi-0.15</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Review OMEMO devices</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>New OMEMO device keys need a trust decision before they can be used for outgoing encrypted messages. Device names are provided by the device owner and, for OMEMO 2, verified against its identity key.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Psi could not decrypt a message from this device because the local session is missing. Review the device and explicitly approve creating a new session. Device names are provided by the device owner and, for OMEMO 2, verified against its identity key.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Device</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14156,22 +15463,6 @@ Migration is possible with Psi-0.15</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Repair creates a fresh Double Ratchet session and sends an empty OMEMO key exchange. It cannot recover the missed message; the sender must send it again. Distrust prevents session recovery.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Trust allows selected contact devices to receive encrypted messages and selected devices of your own account to decrypt message copies. Distrust excludes those devices. Not now leaves them undecided and cancels this encrypted send.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Trust marks the selected sender devices as trusted. Distrust marks them as explicitly untrusted. Not now keeps the message visible but leaves the devices undecided.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Trust selected</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Trust and repair</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14181,10 +15472,6 @@ Migration is possible with Psi-0.15</source>
     </message>
     <message>
         <source>Distrust selected</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Distrust device</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -14200,17 +15487,67 @@ Migration is possible with Psi-0.15</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Could not decrypt a message: the encryption session with this device is broken (%1)</source>
+        <source>Review OMEMO devices — %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Repair OMEMO session</source>
+        <source>Review new identity keys and session repair requests. Newly discovered devices are added to this list while it is open.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>
-
-This device&apos;s identity key is already trusted. Only its encryption session needs to be repaired.</source>
+        <source>Action</source>
+        <translation>Ruch</translation>
+    </message>
+    <message>
+        <source>Trust / approve selected verifies the checked identities and authorizes session repair only for rows marked for repair. Repair cannot recover the missed message. Not now leaves unresolved identities unchanged.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Trust / approve selected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Verify identity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not decrypt a message: the encryption session with this device may need repair (%1)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The selected encryption method does not support groupchat</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Checking room encryption requirements</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This encryption method requires a members-only room</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This encryption method requires a non-anonymous room</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This account&apos;s server cannot publish OMEMO 2 keys for groupchat</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The OMEMO 2 profile is not ready for groupchat</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No encryption</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 (unavailable)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The selected encryption method is unavailable.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -14502,6 +15839,53 @@ Czy chcesz teraz aktywować sesję?</translation>
     <message>
         <source>Clear</source>
         <translation>Wyczyść ekran konsoli</translation>
+    </message>
+</context>
+<context>
+    <name>PsiRtt::Controller</name>
+    <message>
+        <source>Share text while typing (RTT)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Live text sharing is off. You can enable it at any time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sharing live text. The contact chooses separately whether to share back.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the account to connect.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sharing enabled; the selected encryption method must protect extension content.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Live text delivery paused. Check encryption and trust, then switch sharing off and on to retry.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sharing enabled; sending paused in this conversation mode.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the contact&apos;s active device.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the contact&apos;s live text support.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>When enabled, the other participant can read unfinished text.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (waiting for refresh)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -16092,34 +17476,6 @@ Thanks for your patience.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Could not start an OTR session.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>OTR encryption session was cancelled</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>OTR requires a recipient</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>The OTR session with %1 is not established yet</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Could not encrypt the message with OTR</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>OTR decryption session was cancelled</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>The stanza was not a valid OTR message</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>OTR</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16156,10 +17512,6 @@ Thanks for your patience.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>No download source</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Transferring, end-to-end encrypted</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16189,6 +17541,70 @@ Thanks for your patience.</source>
     </message>
     <message>
         <source>Downloading…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Local image is missing or too large</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot decode image</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unsupported image dimensions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Image file unavailable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot open encrypted media</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Media authentication failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot verify media checksum</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Media checksum mismatch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Legacy fingerprint (Curve25519): %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Server capabilities unknown</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unavailable locally</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unavailable on this server</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Awaiting publication</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Publishing keys…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Ready</source>
+        <translation>Gotowy</translation>
+    </message>
+    <message>
+        <source>Publication failed</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -17217,18 +18633,18 @@ Przyczyna: %1</translation>
     </message>
 </context>
 <context>
+    <name>SignOperation</name>
+    <message>
+        <source>Error during sign operation.
+Reason: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>SkinsPlugin</name>
     <message>
         <source>Form</source>
         <translation>Formularz</translation>
-    </message>
-    <message>
-        <source>Preview skin</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Preview</source>
-        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Update skins list</source>
@@ -17239,12 +18655,8 @@ Przyczyna: %1</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Apply selected skin</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Apply</source>
-        <translation>Zastosuj</translation>
+        <translation type="vanished">Zastosuj</translation>
     </message>
     <message>
         <source>Open skin file</source>
@@ -17255,12 +18667,8 @@ Przyczyna: %1</translation>
         <translation>Otwórz</translation>
     </message>
     <message>
-        <source>Remove selected skin</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Remove</source>
-        <translation>Usuń</translation>
+        <translation type="vanished">Usuń</translation>
     </message>
     <message>
         <source>Save</source>
@@ -17324,7 +18732,7 @@ Przyczyna: %1</translation>
     </message>
     <message>
         <source>Can&apos;t save the skin!</source>
-        <translation>Nie można zapisać skórki!</translation>
+        <translation type="vanished">Nie można zapisać skórki!</translation>
     </message>
     <message>
         <source>Delete skin</source>
@@ -17356,7 +18764,7 @@ This allows all settings (icons, toolbar layout) to be picked up correctly. </so
     </message>
     <message>
         <source>Name</source>
-        <translation type="unfinished">Nazwa</translation>
+        <translation>Nazwa</translation>
     </message>
     <message>
         <source>Author</source>
@@ -17368,7 +18776,7 @@ This allows all settings (icons, toolbar layout) to be picked up correctly. </so
     </message>
     <message>
         <source>Actions</source>
-        <translation type="unfinished">Czynności</translation>
+        <translation>Czynności</translation>
     </message>
     <message>
         <source>Overwrite selected skin with the current settings</source>
@@ -17408,6 +18816,10 @@ This allows all settings (icons, toolbar layout) to be picked up correctly. </so
     </message>
     <message>
         <source>Reset %1 CSS-related option(s) to default values.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Do you want to apply %1 skin?</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -18227,6 +19639,19 @@ We hope that you will enjoy using it as we have enjoyed making it!
     </message>
 </context>
 <context>
+    <name>VerifyOperation</name>
+    <message>
+        <source>Error during verify operation.
+Reason: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Verification failed!
+Reason: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>VideoStatusChanger</name>
     <message>
         <source>This plugin is designed to set the custom status when you watching the video in selected video players. 
@@ -18943,6 +20368,13 @@ On the first tab set up a list of contacts for the status of which is monitored.
     </message>
 </context>
 <context>
+    <name>XMPP::EncryptionManager</name>
+    <message>
+        <source>The selected encryption method is unavailable.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>XMPP::Features::FeatureName</name>
     <message>
         <source>ERROR: Incorrect usage of Features class</source>
@@ -19063,6 +20495,17 @@ On the first tab set up a list of contacts for the status of which is monitored.
     </message>
     <message>
         <source>Too many pending serverless messages or connections.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::OmemoEncryption</name>
+    <message>
+        <source>No OMEMO profile is ready. Check the account&apos;s OMEMO setup.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No ready OMEMO profile is shared with the recipient.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -19867,7 +21310,7 @@ You should authenticate %1 as well by asking your own question.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>OTR encryption policy</source>
+        <source>OTR policy for all accounts</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -19939,6 +21382,76 @@ You should authenticate %1 as well by asking your own question.</source>
     </message>
 </context>
 <context>
+    <name>psiotr::OtrEncryptionProvider</name>
+    <message>
+        <source>The OTR session ended</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OTR negotiation was cancelled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not encrypt the message with OTR</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OTR is disabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The OTR account is unavailable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The peer did not establish an OTR session</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not start the OTR session</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>psiotr::OtrEncryptionProvider::Session</name>
+    <message>
+        <source>OTR requires the session&apos;s selected recipient</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OTR requires a direct message for the selected endpoint</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OTR full-content delivery requires a compatible secure RTT peer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not encrypt the RTT packet with OTR</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Missing encrypted body fallback</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OTR can encrypt only a single direct message text body</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OTR is disabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The message sender does not match the OTR session</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The stanza was not a valid OTR message</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>psiotr::PrivKeyWidget</name>
     <message>
         <source>Generate new key</source>
@@ -19953,22 +21466,6 @@ You should authenticate %1 as well by asking your own question.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Are you sure you want to delete the following key?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Account: </source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Fingerprint: </source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Are you sure you want to overwrite the following key?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Delete</source>
         <translation>Kasuj</translation>
     </message>
@@ -19978,6 +21475,18 @@ You should authenticate %1 as well by asking your own question.</source>
     </message>
     <message>
         <source>Confirm action</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Delete the OTR key for %1?
+
+Fingerprint: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Replace the OTR key for %1?
+
+Fingerprint: %2</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
